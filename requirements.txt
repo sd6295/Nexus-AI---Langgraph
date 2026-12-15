@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-google-genai
+langchain-tavily
+langgraph
+langgraph-checkpoint-sqlite
+python-dotenv
+pydantic
+langchain-chroma
+langchain-text-splitters
+pypdf
+streamlit>=1.40.0

@@ -1,0 +1,36 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Databases and vector stores
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+chroma/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Private documents (review before publishing)
+# Uncomment if your PDFs should not be public:
+# documents/*.pdf
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+documents/*.pdf
